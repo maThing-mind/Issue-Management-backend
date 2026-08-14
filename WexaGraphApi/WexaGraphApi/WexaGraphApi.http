@@ -1,0 +1,6 @@
+@WexaGraphApi_HostAddress = http://localhost:5018
+
+GET {{WexaGraphApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
